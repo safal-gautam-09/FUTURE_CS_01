@@ -1,10 +1,19 @@
-# FUTURE_CS_01
-# Future Interns – Cyber Security Task 1
+# Future Interns – Cyber Security Task 1 (FUTURE_CS_01)
+
 # Vulnerability Assessment Report for a Web Application
-# Assessment target: OWASP Juice Shop hosted locally at http://localhost:3000
-# Environment: Windows 11
-# Assessment date: 31 December 2026
-# Tools: Google Chrome DevTools, OWASP ZAP 2.17.1, Nmap 7.993, Npcap 1.90
+
+# Assessment target: 
+OWASP Juice Shop hosted locally at http[:][/][/]localhost[:]3000
+
+# Environment: 
+Windows 11
+
+# Assessment date: 
+31 December 2026
+
+# Tools: 
+Google Chrome DevTools, OWASP ZAP 2.17.1, Nmap 7.993, Npcap 1.90
+
 # Project overview
 This repository documents a read-only, non-destructive assessment of a locally hosted OWASP Juice Shop practice application. The work included inspection of HTTP response headers and cookies, passive traffic analysis with OWASP ZAP, and a basic TCP connection check of the local machine with Nmap.
 
