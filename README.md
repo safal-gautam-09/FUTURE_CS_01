@@ -65,7 +65,6 @@ FUTURE_CS_01/
 ├── evidence-log.md
 
 └── evidence/
-
     └── (add your genuine screenshots here)
 
 # Evidence
