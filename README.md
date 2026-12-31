@@ -61,6 +61,12 @@ FUTURE_CS_01/
 ├── Vulnerability_Assessment_Report.pdf
 
 └── evidence
+    ├── 01-http-request-details.png
+    ├── 02-http-response-headers.png
+    ├── 03-cookie-inspection.png
+    ├── 04-security-overview.png
+    ├── 05-zap-passive-scan-alerts.png
+    └── 06-nmap-localhost-scan.png
 
 # Evidence
 Genuine screenshots captured during my assessment were saved to the evidence/ folder and update evidence-log.md.
