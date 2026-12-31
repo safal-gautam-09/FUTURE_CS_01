@@ -60,12 +60,7 @@ FUTURE_CS_01/
 
 ├── Vulnerability_Assessment_Report.pdf
 
-├── findings.md
-
-├── evidence-log.md
-
-└── evidence/
-    └── (add your genuine screenshots here)
+└── evidence
 
 # Evidence
 Genuine screenshots captured during my assessment were saved to the evidence/ folder and update evidence-log.md.
