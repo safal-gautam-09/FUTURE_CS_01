@@ -48,7 +48,9 @@ The ZAP passive scan reported potential observations including:
 - Timestamp Disclosure – Unix (Low, Low confidence).
 - X-Content-Type-Options Header Missing on a Socket.IO polling endpoint (Low, Medium confidence).
 - Modern Web Application (informational).
-These are scanner observations and have not all been verified as exploitable vulnerabilities. Alerts associated with a Google third-party resource were excluded from target findings.
+
+These are scanner observations and have not all been verified as exploitable vulnerabilities.
+Alerts associated with a Google third-party resource were excluded from target findings.
 
 # Repository structure
 
