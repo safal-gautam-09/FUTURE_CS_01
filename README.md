@@ -42,12 +42,19 @@ The ZAP passive scan reported potential observations including:
 These are scanner observations and have not all been verified as exploitable vulnerabilities. Alerts associated with a Google third-party resource were excluded from target findings.
 
 # Repository structure
+
 FUTURE_CS_01/
+
 ├── README.md
+
 ├── Vulnerability_Assessment_Report.pdf
+
 ├── findings.md
+
 ├── evidence-log.md
+
 └── evidence/
+
     └── (add your genuine screenshots here)
 
 # Evidence
@@ -59,5 +66,6 @@ Genuine screenshots captured during my assessment were saved to the evidence/ fo
 - No active scanning, exploitation, brute force or authentication testing.
 - ZAP alerts require verification and contextual review.
 - Nmap checked only 127.0.0.1:3000.
-Disclaimer
+
+# Disclaimer
 This repository is for educational and defensive cybersecurity documentation. Testing was limited to the locally hosted practice application. Do not scan systems without explicit authorization.
